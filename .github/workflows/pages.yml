@@ -1,0 +1,57 @@
+# GitHub Pages: the organization page (site/) at https://hellwand.github.io/. The project pages
+# under /tasmofleet/, /nova/ and /obsbot4linux/ are deployed by their own repositories.
+#
+# The release list is not edited by hand: the build writes the latest release (tag and date) of
+# every repository the page lists (scripts/stamp-releases.sh). The daily run keeps it current
+# when a project releases; the committed text is only what a local preview shows.
+name: pages
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: build the page
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: copy site/ and stamp the latest releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p dist
+          cp -R site dist/pages
+          scripts/stamp-releases.sh dist/pages/index.html
+          touch dist/pages/.nojekyll
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: dist/pages
+
+  deploy:
+    name: deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hellwand: open source tools for Linux desktops and home labs</title>
+<meta name="description" content="hellwand makes open source tools for Linux desktops and home labs: TasmoFleet, a fleet manager for Tasmota devices; NOVA, an Android client for Unraid; and obsbot4linux, control for OBSBOT webcams on Linux.">
+<meta name="color-scheme" content="light dark">
+<link rel="canonical" href="https://hellwand.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="hellwand: open source tools for Linux desktops and home labs">
+<meta property="og:url" content="https://hellwand.github.io/">
+<meta property="og:image" content="https://hellwand.github.io/assets/hellwand-avatar.png">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="assets/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="./"><img src="assets/hellwand.svg" alt="" width="32" height="32"><span>hellwand</span></a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#principles">How we build</a>
+      <a class="gh" href="https://github.com/hellwand">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap hero-split">
+      <div>
+        <p class="eyebrow">Open source · Linux · home lab</p>
+        <h1>Tools for the machines on your own desk and network.</h1>
+        <p class="lead">Self-hosted, no cloud, tested on real hardware. A fleet manager for Tasmota devices, a native Android client for Unraid, and the missing Linux tools for OBSBOT webcams.</p>
+        <p class="cta">
+          <a class="btn primary" href="#projects">Browse projects</a>
+          <a class="btn" href="https://github.com/hellwand">github.com/hellwand</a>
+        </p>
+      </div>
+      <div class="releases" aria-labelledby="releases-h">
+        <p class="releases-head"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span id="releases-h">latest releases</span></p>
+        <ul>
+          <li><a href="https://github.com/hellwand/tasmofleet/releases/latest"><i style="background:#6aa6e8"></i><span>tasmofleet</span><span class="ver" data-repo="tasmofleet">releases</span></a></li>
+          <li><a href="https://github.com/hellwand/nova/releases/latest"><i style="background:#22d3a4"></i><span>nova</span><span class="ver" data-repo="nova">releases</span></a></li>
+          <li><a href="https://github.com/hellwand/obsbot4linux/releases/latest"><i style="background:#ff9c3d"></i><span>obsbot4linux</span><span class="ver" data-repo="obsbot4linux">releases</span></a></li>
+          <li><a href="https://github.com/hellwand/obsbot4linux-dux/releases/latest"><i style="background:#ff9c3d"></i><span>obsbot4linux-dux</span><span class="ver" data-repo="obsbot4linux-dux">releases</span></a></li>
+          <li><a href="https://github.com/hellwand/obsbot4linux-updater/releases/latest"><i style="background:#ff9c3d"></i><span>obsbot4linux-updater</span><span class="ver" data-repo="obsbot4linux-updater">releases</span></a></li>
+        </ul>
+        <p class="releases-foot">Read from the GitHub releases when the page is built.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="band" aria-labelledby="projects-h">
+    <div class="wrap">
+      <h2 id="projects-h">Projects</h2>
+      <p class="sub">Each project has its own page with screenshots, install steps and links.</p>
+
+      <article class="project wide" style="--p:#6aa6e8;--p-bg:#0f1a27">
+        <div class="project-text">
+          <h3><img src="https://hellwand.github.io/tasmofleet/assets/favicon.svg" alt="" width="32" height="32">TasmoFleet</h3>
+          <p>Back up, check and update your Tasmota devices from one place, on your own server: backups with diff and restore, a settings policy with one-click compliance, and guarded bulk firmware updates.</p>
+          <p class="stack">Go · SQLite · Docker · Unraid · AGPL-3.0</p>
+          <p class="go"><a href="https://hellwand.github.io/tasmofleet/">Website</a><a href="https://hellwand.github.io/tasmofleet/demo/">Live demo</a><a href="https://github.com/hellwand/tasmofleet">Repository</a></p>
+        </div>
+        <div class="project-pic"><img src="https://hellwand.github.io/tasmofleet/assets/dashboard.png" loading="lazy" width="1280" height="860" alt="The TasmoFleet dashboard: fleet state, devices that need attention and recent transactions"></div>
+      </article>
+
+      <div class="grid2 projects">
+        <article class="project" style="--p:#22d3a4;--p-bg:#0f221d">
+          <div class="project-text">
+            <h3><img src="https://hellwand.github.io/nova/favicon.svg" alt="" width="32" height="32">NOVA</h3>
+            <p>Your Unraid server in your pocket: array health, containers, VMs and live metrics in a native Android app.</p>
+            <p class="stack">Kotlin · Jetpack Compose · Android 8+ · GPL-3.0</p>
+            <p class="go"><a href="https://hellwand.github.io/nova/">Website</a><a href="https://f-droid.org/packages/io.github.nofuturekid.nova/">F-Droid</a><a href="https://github.com/hellwand/nova">Repository</a></p>
+          </div>
+          <div class="project-pic phone-pic"><img src="https://hellwand.github.io/nova/assets/screenshots/1.png" loading="lazy" width="1080" height="1920" alt="The NOVA Overview tab with array, CPU and memory cards"></div>
+        </article>
+
+        <article class="project" style="--p:#ff9c3d;--p-bg:#22180d">
+          <div class="project-text">
+            <h3><img src="https://hellwand.github.io/obsbot4linux/assets/favicon.svg" alt="" width="32" height="32">OBSBOT on Linux</h3>
+            <p>Control OBSBOT webcams on Linux, tested with the Tiny 2 Lite: tracking, framing, zoom and presets from the terminal or the desktop bar.</p>
+            <ul class="tools">
+              <li><code>obsbot4linux</code><span>daemon and command line</span></li>
+              <li><code>obsbot4linux-dux</code><span>OBSBOT Control, the Dux bar widget</span></li>
+              <li><code>obsbot4linux-updater</code><span>firmware updates, unofficial</span></li>
+            </ul>
+            <p class="go"><a href="https://hellwand.github.io/obsbot4linux/">Website</a><a href="https://github.com/hellwand/obsbot4linux">Repository</a></p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="principles" aria-labelledby="principles-h">
+    <div class="wrap">
+      <h2 id="principles-h">How we build</h2>
+      <p class="sub">The same rules hold in every repository.</p>
+      <ol class="principles">
+        <li><h3>Your network, your data</h3><p>No cloud accounts and no relays. The tools talk to your own devices and servers.</p></li>
+        <li><h3>Nothing changes on its own</h3><p>Background work only reads. A setting, an update or a flash happens when you start it.</p></li>
+        <li><h3>Tested on real hardware</h3><p>Support levels say what was checked on a real unit, and the evidence is written down.</p></li>
+        <li><h3>Verifiable releases</h3><p>Signed commits, checksums and pinned signing keys tie every download to its source.</p></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="org-line">hellwand: open source tools for Linux desktops and home labs.</p>
+    <p>Unofficial community tools. Tasmota, Unraid&reg; and OBSBOT are trademarks of their owners; hellwand is not affiliated with them.</p>
+    <p><a href="https://github.com/hellwand">GitHub</a> · <a href="https://github.com/hellwand/tasmofleet/discussions">TasmoFleet discussions</a> · <a href="https://github.com/hellwand/hellwand.github.io">Source of this page</a> · Font: Geist, <a href="assets/geist-OFL.txt">SIL OFL 1.1</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
