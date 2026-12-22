@@ -18,8 +18,9 @@ The project pages are not part of this repository. Each project deploys its own 
 | <https://hellwand.github.io/tasmofleet/> | [hellwand/tasmofleet](https://github.com/hellwand/tasmofleet) |
 | <https://hellwand.github.io/nova/> | [hellwand/nova](https://github.com/hellwand/nova) |
 | <https://hellwand.github.io/obsbot4linux/> | [hellwand/obsbot4linux](https://github.com/hellwand/obsbot4linux) |
+| <https://hellwand.github.io/8bitdo4linux/> | [hellwand/8bitdo4linux](https://github.com/hellwand/8bitdo4linux) |
 
-All four pages share one layout: the same base stylesheet in each repository, with the project's
+All five pages share one layout: the same base stylesheet in each repository, with the project's
 own accent colour, so every page deploys on its own. The logo is in `site/assets/hellwand.svg`
 (`favicon.svg` is the small version for 16 to 24 px).
 

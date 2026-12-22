@@ -1,5 +1,5 @@
 # GitHub Pages: the organization page (site/) at https://hellwand.github.io/. The project pages
-# under /tasmofleet/, /nova/ and /obsbot4linux/ are deployed by their own repositories.
+# under /tasmofleet/, /nova/, /obsbot4linux/ and /8bitdo4linux/ are deployed by their own repositories.
 #
 # The release list is not edited by hand: the build writes the latest release (tag and date) of
 # every repository the page lists (scripts/stamp-releases.sh). The daily run keeps it current
