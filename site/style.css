@@ -795,6 +795,9 @@ footer .org-line {
 .project.wide {
   margin-bottom: 20px;
 }
+.projects + .project.wide {
+  margin-top: 20px;
+}
 .project-text {
   flex: 1 1 340px;
   min-width: 0;
